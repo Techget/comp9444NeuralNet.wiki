@@ -1,0 +1,3 @@
+# RNN and word2vec
+### Why do we need word2vec?
+When compare to one hot encoding, word2vec gives us a dense represention for each word. Also it can reflects some kind of meaning of the word, for example vector(king) - vector(man) + vector(woman) should close to vector(queen). I have an implementation which specifically made for adjective, [link](https://github.com/Techget/comp6714InformationRetrieval/tree/master/proj2)
