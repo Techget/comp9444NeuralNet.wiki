@@ -1,4 +1,3 @@
-# Convolution neural network
 http://cs231n.stanford.edu/ is a great lecture to refer to
 ### why it is called convolution?
 use a filter, small square usually, walk through the image step by step. Each computation looks like: ![conv computation](http://cs231n.github.io/assets/cnn/depthcol.jpeg)
