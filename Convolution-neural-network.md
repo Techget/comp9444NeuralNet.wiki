@@ -61,6 +61,7 @@ Max pooling said to be the layer can drastically improve the result. The pool la
    * batch normalization.
 > 30 layers
    * skip connection. Residual Network start with this.  
+```
        -------
        |      |------
        -------      |
@@ -74,7 +75,10 @@ Max pooling said to be the layer can drastically improve the result. The pool la
       -------       |  
        |      |-----|
        --------
-      What we try to computer is H(x) = F(x) + x, so that F(x) is an rectification of x, instead of adjust original x every time
+```
+      
+   * What we try to computer is H(x) = F(x) + x, so that F(x) is an rectification of x, instead of adjust original x every time
+
 > 100 layers or more
    *  Dense network. Identity skip connections, each layer is connected by shortcut connections to all preceding layers.
 The structure would be image->conv->[dense block]->conv->pooling
