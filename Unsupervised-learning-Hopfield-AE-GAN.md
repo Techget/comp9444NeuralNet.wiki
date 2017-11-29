@@ -1,4 +1,3 @@
-# Unsupervised-learning-Hopfield-AE-GAN
 ### Anatomy of Variational AutoEncoder(VAE)
 First explain autoencoder, a simple neural network, input and output are the same value, trained to compress and restore the value. Structure like following:
 
