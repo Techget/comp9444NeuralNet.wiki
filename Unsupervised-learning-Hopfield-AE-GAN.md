@@ -17,3 +17,5 @@ This markdown shit can't draw pic, prohibit my expression.....
 ### Purpose of Hopfield network
 Its purpose is to restore the saved patterns with partial input. 
 
+### GAN general architecture
+![GAN architecture](https://d3ansictanv2wj.cloudfront.net/GAN_Overall-7319eab235d83fe971fb769f62cbb15d.png)
